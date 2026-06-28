@@ -1,0 +1,17 @@
+﻿# dependencies / build output
+node_modules/
+target/
+dist/
+.temp/
+temp/
+*.class
+*.jar
+*.war
+*.log
+
+# IDE / VCS metadata
+.idea/
+.vscode/
+.svn/
+.DS_Store
+Thumbs.db
